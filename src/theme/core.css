@@ -1,0 +1,57 @@
+/* โทนพื้นหลังแอป */
+.ios, .md {
+  --ion-background-color: #f5f3ff;      /* ม่วงอ่อนพาสเทล */
+  --ion-text-color: #2d2d2d;            /* สีข้อความเข้มอ่านง่าย */
+}
+
+/* Toolbar */
+ion-toolbar {
+  --background: linear-gradient(135deg, #6c63ff, #b983ff);
+  --color: #ffffff;
+  --border-color: transparent;
+  --padding-top: 6px;
+  --padding-bottom: 6px;
+}
+
+/* ปุ่มย้อนกลับ */
+ion-back-button {
+  color: #ffffff !important;
+  --color-focused: #f4eaff;
+  --color-hover: #eaddff;
+}
+
+/* List item */
+ion-item {
+  --background: rgba(255, 255, 255, 0.4);
+  --background-hover: rgba(185, 131, 255, 0.25);
+  --border-radius: 12px;
+  margin: 8px 0;
+  backdrop-filter: blur(6px);
+  --color: #2d2d2d;
+}
+
+/* Label */
+ion-label {
+  --color: #2d2d2d;
+  font-weight: 500;
+}
+
+/* รูปภาพ */
+ion-img {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* ปุ่มทั่วไป */
+ion-button {
+  --background: linear-gradient(135deg, #6c63ff, #b983ff);
+  --border-radius: 14px;
+  --color: #fff;
+}
+
+/* Card Style */
+ion-card {
+  --background: #ffffffcc;
+  backdrop-filter: blur(4px);
+  border-radius: 16px;
+}

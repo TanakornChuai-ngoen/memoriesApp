@@ -1,2 +1,98 @@
-/* For information on how to create your own theme, please see:
-http://ionicframework.com/docs/theming/ */
+@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600&display=swap');
+
+:root {
+  --ion-color-primary: #3acb9c;
+  --ion-color-primary-rgb: 58, 203, 156;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #34b389;
+  --ion-color-primary-tint: #58d3ab;
+
+  --ion-color-secondary: #ffdd7e;
+  --ion-color-secondary-rgb: 255, 221, 126;
+  --ion-color-secondary-contrast: #000000;
+  --ion-color-secondary-shade: #e6c56e;
+  --ion-color-secondary-tint: #ffe399;
+
+  --ion-color-tertiary: #ebf7f3;
+  --ion-color-tertiary-rgb: 235, 247, 243;
+  --ion-color-tertiary-contrast: #000000;
+  --ion-color-tertiary-shade: #d4e8e0;
+  --ion-color-tertiary-tint: #f3fbf8;
+
+  --ion-background-color: #e7f9f2;
+  --ion-text-color: #2a2a2a;
+
+  --ion-color-success: #2dd36f;
+  --ion-color-warning: #ffcc00;
+  --ion-color-danger: #ff6f61;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ion-background-color: #1e1f1d;
+    --ion-text-color: #e7e7e7;
+    --ion-color-primary: #4cd1a2;
+    --ion-color-secondary: #ffd966;
+    --ion-color-tertiary: #2b3a36;
+  }
+
+  ion-card {
+    background-color: #2a2b28;
+  }
+}
+ion-content, 
+body {
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+  text-align: center;
+  height: 100vh;
+  margin: 0;
+}
+
+ion-button {
+  border-radius: 10px;
+  text-transform: none;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  transition: all 0.25s ease;
+  background: var(--ion-color-primary);
+  color: var(--ion-color-primary-contrast);
+}
+ion-button:hover {
+  background: var(--ion-color-secondary);
+  filter: brightness(1.05);
+  transform: translateY(-2px);
+}
+ion-button:active {
+  transform: scale(0.97);
+  filter: brightness(0.9);
+}
+
+ion-back-button {
+  --color: #ffffff;
+}
+
+ion-list ion-item {
+  --background: var(--ion-color-tertiary);
+  border-radius: 10px;
+  margin-bottom: 10px;
+  transition: background 0.3s ease, transform 0.2s;
+}
+ion-item::part(native):hover {
+  background: var(--ion-color-secondary-tint);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transform: translateY(-1px);
+}
+
+ion-toolbar {
+  --background: var(--ion-color-primary);
+  --color: var(--ion-color-primary-contrast);
+  box-shadow: none;
+}
+
+ion-label {
+  color: #1c1c1c;
+  
+}
